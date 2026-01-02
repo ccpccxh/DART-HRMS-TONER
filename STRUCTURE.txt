@@ -1,0 +1,51 @@
+toner-dart-ms-github/
+├── src/                                    # 核心源代码
+│   ├── preprocessing/                      # 数据预处理（1个文件）
+│   │   └── data_preprocessing_hierarchical_fixed.py
+│   │
+│   ├── models/                             # 模型训练（3个文件）
+│   │   ├── brand_model_5fold_validation.py
+│   │   ├── final_hybrid_prototypical_siamese_5fold.py
+│   │   └── qc_vs_statistical_prototypical_siamese_comparison.py
+│   │
+│   ├── validation/                         # 交叉验证（1个文件）
+│   │   └── external_data_validation_with_best_model.py
+│   │
+│   ├── interpretability/                   # 可解释性分析
+│   │   ├── shap/                          # SHAP分析（2个文件）
+│   │   │   ├── 44_final_complete_shap_regeneration.py
+│   │   │   └── english_shap_charts.py
+│   │   │
+│   │   └── hrms/                          # HRMS化学归属（2个文件）
+│   │       ├── extract_hrms_for_top_features.py
+│   │       └── refine_chemical_attribution.py
+│   │
+│   └── feature_selection/                  # 特征选择（2个文件）
+│       ├── enhanced_analytical_chemistry_filtering.py
+│       └── analytical_chemistry_vs_statistical_feature_selection.py
+│
+├── paper_figures/                          # 论文图表生成（6个文件）
+│   ├── generate_647_binning_story_fixed.py
+│   ├── generate_supporting_figure_s1.py
+│   ├── generate_improved_spectra.py
+│   ├── reviewer_response_figures.py
+│   ├── qc_vs_statistical_final_comparison.py
+│   └── generate_paper_model_figures.py
+│
+└── results/                                # 结果输出
+    ├── tables/                            # 数据表（2个CSV）
+    │   ├── hrms_refined_attribution.csv
+    │   └── hrms_dominant_peaks.csv
+    │
+    └── figures/                           # 图表（5个PNG）
+        ├── Supporting_Figure_647_Binning_Story.png
+        ├── Supporting_Figure_S1.png
+        ├── qc_vs_statistical_final_comparison.png
+        ├── reviewer_modification_A_spectra_comparison.png
+        └── reviewer_modification_A_zoomed_spectra.png
+
+统计：
+- Python脚本: 18个
+- 数据表: 2个CSV
+- 图表: 5个PNG
+- 总计: 25个文件
